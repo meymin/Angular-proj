@@ -1,0 +1,20 @@
+.container{
+    height: 100%;
+    background-color: #e0e6ed;
+    direction: ltr;
+}
+.side-menu{
+    list-style: none;
+    top: 100%;
+    right: 10px;
+    padding: 0px;
+    
+}
+.side-menu li:hover{
+    background-color: #b8c4d0;
+    box-shadow: 0px 2px 3px #585856;
+ }
+ 
+.side-menu li a{
+    color: #2c3e50;
+ }

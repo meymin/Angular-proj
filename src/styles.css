@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: nazi;
+}
+html, body { 
+    height: 100%;;
+     margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+     margin: 0;
+      font-family: Roboto, "Helvetica Neue", sans-serif; 
+     }
+
+app-root {
+  display: block;
+  width: 100%;
+}
+.container{
+    width: 100%;
+    float: right;
+    
+}
+

@@ -1,0 +1,22 @@
+.container{
+    width: 100%;
+}
+.main-container{
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 140px);
+    direction: ltr;
+}
+app-left-menu{
+    width: 50%;
+    display: block;
+   
+}
+app-placeholder{
+    flex: 1;
+    display: block;
+}
+app-right-bar{
+    width: 20%;
+    display: block;
+}

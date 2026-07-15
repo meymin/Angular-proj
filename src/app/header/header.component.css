@@ -1,0 +1,61 @@
+header {
+     width: 100%;
+    height: 100px;
+
+    background: rgb(2, 0, 36);
+    background: linear-gradient(277deg, rgba(2, 0, 36, 1) 0%, rgba(14, 14, 113, 1) 56%, rgba(0, 212, 255, 1) 100%);
+}
+.container {
+   
+    padding: 0 40px;
+    
+    
+
+}
+ul {
+    list-style: none;
+}
+.header-logo {
+    float: right;
+    padding-top: 10px;
+
+}
+ul li{
+    display: inline-block;
+    float: right;
+    position: relative;
+    padding: 30px 10px;
+}
+.name{
+     display: inline-block;
+    float: right;
+    position: relative;
+    padding: 30px 10px;
+    color: aliceblue;
+    font-size: 50px;
+}
+.name:hover{
+    cursor: pointer;
+}
+ul li a{
+    color: aliceblue;
+    font-size: 20px;
+}
+ul li a:hover{
+    color: rgb(221, 6, 6);
+}
+
+.left-items{
+    float: left;
+    padding: 10px 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgb(238, 0, 0);
+    
+}
+.left-items a{
+    color: rgb(255, 252, 252);
+}
+.left-items:hover{
+    background-color: crimson;
+}
